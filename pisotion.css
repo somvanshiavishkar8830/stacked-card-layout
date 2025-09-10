@@ -1,0 +1,149 @@
+
+/* box */
+
+body{
+    background-color: black;
+}
+
+/* 1st box  */
+#box{
+    width: 12rem;
+    height: 12rem;
+    background-color: green;
+    
+}
+#box2{
+    width: 12rem;
+    height: 12rem;
+    position: absolute;
+    top: 3rem;
+    left: 3rem;
+    background-color: blue;
+    
+}
+
+/* 3rd box */
+#box3{
+ width: 12rem;
+    height: 12rem;
+    position: absolute;
+    top: 6rem;
+    left: 6rem;
+    background-color:yellow;
+    
+}
+#box4{
+    width: 12rem;
+    height: 12rem;
+    position: absolute;
+    top: 9rem;
+    left: 9rem;
+    background-color: red;
+    
+}
+
+/* 5th box */
+#box5{
+    width: 12rem;
+    height: 12rem;
+    position: absolute;
+    top: 12rem;
+    left: 12rem;
+    background-color: aqua;
+    
+}
+#box6{
+    width: 12rem;
+    height: 12rem;
+    position: absolute;
+    top: 15rem;
+    left: 15rem;
+    background-color:brown;
+    
+}
+#box7{
+    width: 12rem;
+    height: 12rem;
+    position: absolute;
+    top: 18rem;
+    left: 18rem;
+    background-color:purple;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+#box2{
+       width: 12rem;
+    height: 12rem;
+    background-color: red;
+}
+#box3{
+       width: 12rem;
+    height: 12rem;
+    background-color: blue;
+}
+#box4{
+       width: 12rem;
+    height: 12rem;
+    background-color: aqua;
+}
+#box5{
+       width: 12rem;
+    height: 12rem;
+    background-color: yellow;
+}
+
+
+
+
+
+
+  */
